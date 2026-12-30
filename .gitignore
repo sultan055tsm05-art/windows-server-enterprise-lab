@@ -1,0 +1,10 @@
+*.vdi
+*.iso
+*.vbox*
+*.sav
+*.evtx
+*.log
+*.pfx
+*.key
+.env*
+*.zip
